@@ -1,0 +1,30 @@
+
+{
+  "source_of_truth": {
+    "audiences": ["Student", "Parent", "Business", "Educator", "All"],
+    "routes": {
+      "role_hubs": ["/student", "/parent", "/business", "/educator"],
+      "topic_hubs": "/topics/{tag}",
+      "articles": "/articles/{slug}",
+      "roadmap": "/start-here",
+      "legal": ["/privacy-policy", "/terms-of-service", "/cookie-policy"]
+    },
+    "languages": ["en", "sw", "fr", "es", "hi", "de"],
+    "themes": ["light", "dark", "night"]
+  },
+  "phase_plan": [
+    { "phase": 1, "name": "Core content engine", "status": "pending" },
+    { "phase": 2, "name": "Roadmap + recommendations + image QA", "status": "pending" },
+    { "phase": 3, "name": "AI assistance features", "status": "pending" },
+    { "phase": 4, "name": "Legal + theme + translation + polish", "status": "pending" },
+    { "phase": 5, "name": "Video + book integration", "status": "pending" }
+  ],
+  "guardrails": [
+    "no_random_roles",
+    "no_placeholder_links",
+    "no_silent_article_overwrites",
+    "roadmap_sync_required",
+    "image_qa_and_lock_required"
+  ],
+  "change_scope_confirmation": "Only project metadata and phase plan were created; no UI or content altered yet."
+}

@@ -1,0 +1,112 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "An abstract, glowing digital shield protecting a network of interconnected nodes, representing global cybersecurity.",
+      "imageUrl": "https://images.unsplash.com/photo-1762279389083-abf71f22d338?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3liZXJzZWN1cml0eSUyMGFic3RyYWN0fGVufDB8fHx8MTc2NTU1MzQ2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cybersecurity abstract"
+    },
+    {
+      "id": "start-here-hero",
+      "description": "A clean, organized desk with a laptop, notebook, and a cup of coffee, signifying the start of a learning journey.",
+      "imageUrl": "https://images.unsplash.com/photo-1587721913781-f2c3c952498f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsZWFybmluZyUyMGpvdXJuZXl8ZW58MHx8fHwxNzY1NjQ2MjY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "learning journey"
+    },
+    {
+      "id": "about-us",
+      "description": "A diverse group of people collaborating on a project in a bright, modern office space, representing teamwork and innovation.",
+      "imageUrl": "https://images.unsplash.com/photo-1758873268631-fa944fc5cad2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2xsYWJvcmF0aW9uJTIwZGl2ZXJzaXR5fGVufDB8fHx8MTc2NTY0NTIzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "collaboration diversity"
+    },
+    {
+      "id": "student-laptop",
+      "description": "A focused student wearing headphones works on a laptop in a modern, well-lit library, symbolizing digital learning.",
+      "imageUrl": "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHVkZW50JTIwbGFwdG9wfGVufDB8fHx8MTc2NTY0NTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student laptop"
+    },
+    {
+      "id": "parent-child-computer",
+      "description": "A parent and child sit together at a computer, the parent guiding the child on how to use it safely.",
+      "imageUrl": "https://images.unsplash.com/photo-1669310746279-ac8fc008866d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwYXJlbnQlMjBjaGlsZCUyMGNvbXB1dGVyfGVufDB8fHx8MTc2NTYyMDA3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parent child computer"
+    },
+    {
+      "id": "business-data",
+      "description": "A team of diverse business professionals collaborates around a table, analyzing data on a laptop screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1746014601017-4e515ef51722?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxidXNpbmVzcyUyMGRhdGF8ZW58MHx8fHwxNzY1NjIwMDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business data"
+    },
+    {
+      "id": "cloud-security",
+      "description": "An abstract visualization of cloud computing with glowing network lines connected to a central cloud icon.",
+      "imageUrl": "https://images.unsplash.com/photo-1760085099136-6cbd765ea718?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xvdWQlMjBzZWN1cml0eXxlbnwwfHx8fDE3NjU2MjAwNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cloud security"
+    },
+    {
+      "id": "digital-security",
+      "description": "A digital padlock icon on a screen, symbolizing MFA and account security.",
+      "imageUrl": "https://images.unsplash.com/photo-1667372283587-e1557c08aca4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaWdpdGFsJTIwc2VjdXJpdHl8ZW58MHx8fHwxNzY1NzE5Mjg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital security"
+    },
+    {
+      "id": "email-inbox",
+      "description": "An email inbox on a screen with one message highlighted, representing a phishing attempt.",
+      "imageUrl": "https://images.unsplash.com/photo-1620287341401-e2945a4b9daa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlbWFpbCUyMGluYm94fGVufDB8fHx8MTc2NTY1MDgyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "email inbox"
+    },
+    {
+      "id": "home-network",
+      "description": "A home router with glowing lights, symbolizing a secure home network.",
+      "imageUrl": "https://images.unsplash.com/photo-1750711731797-25c3f2551ff8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxob21lJTIwbmV0d29ya3xlbnwwfHx8fDE3NjU3MTkyODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "home network"
+    },
+    {
+      "id": "classroom-teaching",
+      "description": "A teacher in front of a class, pointing to a screen about digital citizenship.",
+      "imageUrl": "https://images.unsplash.com/photo-1738618139780-dc7478cf72f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjbGFzc3Jvb20lMjB0ZWFjaGluZ3xlbnwwfHx8fDE3NjU2Mjg0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classroom teaching"
+    },
+    {
+      "id": "data-privacy-lock",
+      "description": "An abstract image representing data privacy, with locks and keys protecting files.",
+      "imageUrl": "https://images.unsplash.com/photo-1603985529862-9e12198c9a60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXRhJTIwcHJpdmFjeXxlbnwwfHx8fDE3NjU3MTkyODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data privacy"
+    },
+    {
+      "id": "student-sad",
+      "description": "A student looking sad while looking at their phone, representing cyberbullying.",
+      "imageUrl": "https://images.unsplash.com/photo-1750380075858-b2cb1919201d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVkZW50JTIwc2FkfGVufDB8fHx8MTc2NTcxOTI4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student sad"
+    },
+    {
+      "id": "classroom-technology",
+      "description": "A modern classroom with students using tablets and laptops for learning.",
+      "imageUrl": "https://images.unsplash.com/photo-1636593029233-ae18eba29fe0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbGFzc3Jvb20lMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc2NTYzOTY0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classroom technology"
+    },
+    {
+      "id": "office-presentation",
+      "description": "A person giving a presentation about security to a group of employees in an office.",
+      "imageUrl": "https://images.unsplash.com/photo-1690191794328-b2c75ebd86df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvZmZpY2UlMjBwcmVzZW50YXRpb258ZW58MHx8fHwxNzY1NzE5Mjg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office presentation"
+    },
+    {
+      "id": "emergency-plan",
+      "description": "A flowchart showing an emergency incident response plan on a whiteboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlbWVyZ2VuY3klMjBwbGFufGVufDB8fHx8MTc2NTcxOTI4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "emergency plan"
+    },
+    {
+      "id": "family-time",
+      "description": "A happy family spending quality time together, away from screens.",
+      "imageUrl": "https://images.unsplash.com/photo-1549721248-f604b1767edf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW1pbHklMjB0aW1lfGVufDB8fHx8MTc2NTY1MDgyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family time"
+    },
+    {
+      "id": "tech-evolution-book-cover",
+      "description": "Stylized book cover for 'Tech Evolution' showing a blend of historical and futuristic technology.",
+      "imageUrl": "https://images.unsplash.com/photo-1722706731901-d263f929a100?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxldm9sdXRpb24lMjBib29rfGVufDB8fHx8MTc2NTczNzUyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "evolution book"
+    }
+  ]
+}
